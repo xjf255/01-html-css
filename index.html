@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page - Práctica UMG</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">MiMarca</div>
+  <nav class="nav">
+    <a href="#servicios">Servicios</a>
+    <a href="#simulador">Simulador</a>
+    <a href="#herramientas">Herramientas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 2. Sección Hero -->
+  <section class="hero">
+    <h1>Construimos soluciones digitales</h1>
+    <p>Ayudamos a tu negocio a crecer con tecnología de vanguardia.</p>
+
+    <!-- Botón que activa el Modal -->
+    <p class="cont">Contador <span id="contador">0</span></p>
+
+    <button id="btn-abrir-modal" class="btn-cta">
+      ▶ Ver Tutorial en Video
+    </button>
+  </section>
+
+  <!-- 3. Sección Servicios (CSS Grid) -->
+<section id="servicios" class="servicios">
+  <div class="tarjeta">
+    <h3>Desarrollo Web</h3>
+    <p>Sitios rápidos y modernos.</p>
+  </div>
+  <div class="tarjeta">
+    <h3>APIs & Backend</h3>
+    <p>Backends robustos y escalables.</p>
+  </div>
+  <div class="tarjeta">
+    <h3>Consultoría</h3>
+    <p>Te ayudamos a elegir la mejor arquitectura.</p>
+  </div>
+</section>
+
+<!-- 4. Simulador de Métricas (Tabla HTML) -->
+<section id="simulador" class="seccion-simulador">
+  <h2>Simulador de Métricas y Tráfico</h2>
+  <p class="subtitulo">Ejemplo de tabla de datos dinámicos simulados:</p>
+
+  <div class="contenedor-tabla">
+    <table class="tabla-datos">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Proyecto</th>
+          <th>Métricas / Visitas</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#001</td>
+          <td>E-commerce Tienda</td>
+          <td>12,450 visitas/mes</td>
+          <td><span class="badge badge-exito">Activo</span></td>
+        </tr>
+        <tr>
+          <td>#002</td>
+          <td>Portal de Noticias</td>
+          <td>45,200 visitas/mes</td>
+          <td><span class="badge badge-exito">Activo</span></td>
+        </tr>
+        <tr>
+          <td>#003</td>
+          <td>App de Consultoría</td>
+          <td>3,100 visitas/mes</td>
+          <td><span class="badge badge-alerta">En Pausa</span></td>
+        </tr>
+        <tr>
+          <td>#004</td>
+          <td>API de Pagos</td>
+          <td>98,000 req/día</td>
+          <td><span class="badge badge-exito">Activo</span></td>
+        </tr>
+        <tr>
+          <td>#005</td>
+          <td>Tracker de Datos</td>
+          <td>900,000 req/día</td>
+          <td><span class="badge badge-error">Suspendido</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 5. Enlaces y Búsqueda Externa -->
+<section id="herramientas" class="seccion-acciones">
+  <h2>Investiga e Indaga Más</h2>
+  <p>Aprende más sobre desarrollo web utilizando motores de búsqueda:</p>
+
+  <div class="grupo-botones">
+    <a href="https://www.google.com" target="_blank" rel="noopener noreferrer" class="btn-externo google">
+      🔍 Ir a Google
+    </a>
+
+    <a href="https://www.google.com/search?q=mejores+practicas+html5+y+css3" target="_blank" rel="noopener noreferrer" class="btn-externo buscar">
+      🚀 Buscar Buenas Prácticas
+    </a>
+  </div>
+</section>
+
+<!-- 6. Modal / Ventana Emergente para el Video -->
+<div id="modal-video" class="modal-overlay">
+  <div class="modal-contenido">
+    <button id="btn-cerrar-modal" class="btn-cerrar">&times;</button>
+    <h3>Tutorial: Introducción a HTML y CSS</h3>
+
+    <div class="contenedor-video">
+      <!-- Video embebido de YouTube -->
+      <iframe id="iframe-video" width="560" height="315" src="https://www.youtube.com/embed/0acgpCo6HFc?si=goq2orO-CfGsyt-g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<!-- 7. Footer -->
+<footer id="contacto" class="footer">
+  <p>&copy; 2026 MiMarca. Todos los derechos reservados.</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
